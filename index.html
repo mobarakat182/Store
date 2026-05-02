@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="store">
+      <div id="head">
+        <h2>STORE</h2>
+        <p>product management system</p>
+      </div>
+      <div id="input">
+        <input id="title" type="text" placeholder="title" />
+        <div class="dateAndSheet">
+        <input id="date" type="date">
+        <input id="sheet" type="text" placeholder="sheet Status">
+        <input id="number" type="text" placeholder="Invoice number">
+        </div>
+        <div class="price">
+          <input id="price" type="number" placeholder="price" />
+          <input id="amount" type="number" placeholder="amount" />
+          <input id="other" type="number" placeholder="other+" />
+          <input id="discount" type="number" placeholder="discount" />
+          <small id="total"></small>
+        </div>
+        <input id="count" type="number" placeholder="count" />
+        <input id="category" type="text" placeholder="category" />
+        <button id="create">create</button>
+      </div>
+      <div id="output">
+        <div id="searchBlock">
+          <input onkeyup="searchData(this.value)" id="search" type="text" placeholder="search" />
+        </div>
+        <div class="btnsearch">
+          <button onclick="getSearchMood(this.id)" id="searchTitle">Search By Title</button>
+          <button onclick="getSearchMood(this.id)" id="searchCategory">Search By Category</button>
+        </div>
+        <div id="deleteAll"></div>
+        <table id="table">
+          <tr>
+            <th>ID</th>
+            <th>Date</th>
+            <th>Sheet</th>
+            <th>Number</th>
+            <th>title</th>
+            <th>price</th>
+            <th>amount</th>
+            <th>other</th>
+            <th>discount</th>
+            <th>total</th>
+            <th>category</th>
+            <th>update</th>
+            <th>delete</th>
+          </tr>
+          <tbody id="tbody">
+            
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
